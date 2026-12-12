@@ -2,6 +2,8 @@
 
 The scene editor for [Elemental](https://github.com/Claws02/Elemental): build towns, courtyards, puzzles and story scenes on an iPad, play them on the spot, and hand them to the game.
 
+Where things stand and what's next: [`docs/STATUS.md`](docs/STATUS.md). What was done: [`docs/LOG.md`](docs/LOG.md).
+
 **Open the editor:** its claude.ai page (a private link; ask Claude for it). It's one self-contained page, built for iPad and usable in any browser.
 
 ## What it edits
